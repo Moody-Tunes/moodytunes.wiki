@@ -2,15 +2,54 @@ This page contains information on code styling and proper way to open pull reque
 
 
 ## Style Standards
-When in doubt, use PEP8. It's the standard style guide for Python, incorporated in some fashion by many companies who use the language. You can read the whole [document on PEP8](https://www.python.org/dev/peps/pep-0008/), but by and large follow these four rules and you'll be okay:
+When in doubt, use PEP8. It's the standard style guide for Python, incorporated in some fashion by many organizations who use the language. You can read the whole [document on PEP8](https://www.python.org/dev/peps/pep-0008/), but by and large follow these four rules and you'll be okay:
 
 1. Variable Naming
 
+Variables should be named using `snake_case_syntax`
+
+Classes should be named using `CamelCaseSyntax`
+
+Modules should be named using `snake_case_syntax`
+
+Settings should be named using `UPPER_CASE_WITH_UNDERSCORES`
+
 2. Multi-Line Formatting
+
+We use a 79 character line limit. If your code line is longer, use multi line formatting to separate function calls. For nested calls, you can use indentation to align the arguments.
+
+```python
+logger.info(
+    'Making a super long logging call with {variable_a} and {variable_b}'.format(
+        variable_a='my_one_var',
+        variable_b='my_other_var'
+    )
+)
+```
 
 3. Line Spacing
 
+Two line breaks between class definitions. One line between function declarations.
+
+Imports should start with standard library imports, then Django imports, then third party imports, then our imports.
+
+```python
+import os
+
+from django.conf import settings
+
+from requests import request
+
+from tunes.models import Emotion
+```
+
 4. General Syntax ("The Pythonic Way")
+
+Explicit is better than implicit.
+
+Errors should never pass silently. Unless explicitly silenced.
+
+Simple is better than complex. Complex is better than complicated.
 
 
 ## Opening Pull Requests and Issues
