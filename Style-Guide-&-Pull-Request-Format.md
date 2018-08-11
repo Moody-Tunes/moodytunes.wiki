@@ -16,7 +16,7 @@ Settings should be named using `UPPER_CASE_WITH_UNDERSCORES`
 
 ### Multi-Line Formatting
 
-We use a 79 character line limit. If your code line is longer, use multi line formatting to separate function calls. For nested calls, you can use indentation to align the arguments.
+We use a 120 character line limit. If your code line is longer, use multi line formatting to separate function calls. For nested calls, you can use indentation to align the arguments.
 
 ```python
 logger.info(
