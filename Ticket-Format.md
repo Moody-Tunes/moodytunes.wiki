@@ -1,4 +1,4 @@
-Note this guide follows the format of #2 to demonstrate a real ticket following this format.
+Note this guide follows the format of [#2](https://github.com/Moody-Tunes/moodytunes/issues/2) to demonstrate a real ticket following this format.
 
 Any ticket(s) that are blocked or blocking this ticket. Blocks goes first, followed by blocked by.
 
