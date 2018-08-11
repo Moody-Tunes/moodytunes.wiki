@@ -3,14 +3,14 @@ Any ticket(s) that are blocked or blocking this ticket. Blocks goes first, follo
 > BLOCKS #ticket_number
 > BLOCKED BY #ticket_number
 
-# Short description of what the ticket is meant to solve/accomplish. English preferred here, speak in high level
-# concepts with focus on the desired outcome of this ticket.
+Short description of what the ticket is meant to solve/accomplish. English preferred here, speak in high level
+concepts with focus on the desired outcome of this ticket.
 
 > Once the database is built, we can write a script that will pull songs from Spotify's API. This script will fetch a reasonable number of songs from Spotify, parse the response for the needed information, and create song records from the data. This should be written as a management command, to allow for access to Django's model library and settings configuration.
 
-# Any relevant information/planning notes/questions. Give context in this section and potential suggested
-# solutions. Note the corresponding work need not follow the suggested implementation to the letter if it still
-# accomplishes the desired outcome
+Any relevant information/planning notes/questions. Give context in this section and potential suggested
+solutions. Note the corresponding work need not follow the suggested implementation to the letter if it still
+accomplishes the desired outcome
 
 > Previously we've gathered songs from playlists, I think we can use the same approach here. For a number of genres in a collection, fetch a batch of songs from a random playlist and save those. We should be sure to keep track of how many songs we create and limit to a configurable amount. Additionally, it might make sense to have some backoff between making requests to Spotify to avoid going over a rate limit.
 
@@ -20,10 +20,9 @@ Any ticket(s) that are blocked or blocking this ticket. Blocks goes first, follo
 
 > Offer ability to run command from admin interface. We can use django-admincommand to accomplish this.
 
-# Include concrete product this story should produce
+Include concrete product this story should produce
 
 > Deliverables
 
 > Management command to create Song instances from Spotify API
 > Proper unit test coverage
-
