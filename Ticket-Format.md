@@ -14,7 +14,7 @@ accomplishes the desired outcome
 
 > Previously we've gathered songs from playlists, I think we can use the same approach here. For a number of genres in a collection, fetch a batch of songs from a random playlist and save those. We should be sure to keep track of how many songs we create and limit to a configurable amount. Additionally, it might make sense to have some backoff between making requests to Spotify to avoid going over a rate limit.
 
-The data we retrieve should be full: any songs without sentiment and valence should not be saved to the database. This can help to keep our data properly in order and avoid the issue of a nullable field.
+> The data we retrieve should be full: any songs without sentiment and valence should not be saved to the database. This can help to keep our data properly in order and avoid the issue of a nullable field.
 
 > Keys must be kept secure. Configure with environment variables or personal settings file.
 
@@ -26,3 +26,6 @@ Include concrete product this story should produce
 
 > Management command to create Song instances from Spotify API
 > Proper unit test coverage
+
+
+Additional information (documentation, testing notes, design decisions) should be included as a comment on the ticket with the proper header
