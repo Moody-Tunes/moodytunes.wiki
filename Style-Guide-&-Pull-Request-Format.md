@@ -6,17 +6,17 @@ When in doubt, use PEP8. It's the standard style guide for Python, incorporated 
 
 1. Variable Naming
 
-Variables should be named using `snake_case_syntax`
+- Variables should be named using `snake_case_syntax`
 
-Classes should be named using `CamelCaseSyntax`
+- Classes should be named using `CamelCaseSyntax`
 
-Modules should be named using `snake_case_syntax`
+- Modules should be named using `snake_case_syntax`
 
-Settings should be named using `UPPER_CASE_WITH_UNDERSCORES`
+- Settings should be named using `UPPER_CASE_WITH_UNDERSCORES`
 
 2. Multi-Line Formatting
 
-We use a 79 character line limit. If your code line is longer, use multi line formatting to separate function calls. For nested calls, you can use indentation to align the arguments.
+- We use a 79 character line limit. If your code line is longer, use multi line formatting to separate function calls. For nested calls, you can use indentation to align the arguments.
 
 ```python
 logger.info(
@@ -29,9 +29,9 @@ logger.info(
 
 3. Line Spacing
 
-Two line breaks between class definitions. One line between function declarations.
+- Two line breaks between class definitions. One line between function declarations.
 
-Imports should start with standard library imports, then Django imports, then third party imports, then our imports.
+- Imports should start with standard library imports, then Django imports, then third party imports, then our imports.
 
 ```python
 import os
@@ -45,11 +45,11 @@ from tunes.models import Emotion
 
 4. General Syntax ("The Pythonic Way")
 
-Explicit is better than implicit.
+- Explicit is better than implicit.
 
-Errors should never pass silently. Unless explicitly silenced.
+- Errors should never pass silently. Unless explicitly silenced.
 
-Simple is better than complex. Complex is better than complicated.
+- Simple is better than complex. Complex is better than complicated.
 
 
 ## Opening Pull Requests and Issues
