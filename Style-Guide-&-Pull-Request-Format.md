@@ -16,17 +16,17 @@ When in doubt, use PEP8. It's the standard style guide for Python, incorporated 
 ## Opening Pull Requests and Issues
 We welcome all suggestions for improvements to this project, and simply ask that you follow a standard protocol for contributions:
 
-1. Open An Issue
+### 1. Open An Issue
 
 To keep track of the changes made to the codebase, we ask that any changes have an associated issue documenting the reason for the changes and what is expected to be completed. You can open an issue [on the Github Issue page](https://github.com/Moody-Tunes/moodytunes/issues), please try to follow the convention for ticket structure which can be found [in our wiki](https://github.com/Moody-Tunes/moodytunes/wiki/Ticket-Format).
 
-2. Write Your Code
+### 2. Write Your Code
 
 After you've written the issue, you can get to working on it. You should checkout a feature branch while doing your work on the ticket.
 
 Branch naming convention: `{ticket_number}-{short-description-here}`
 ex. `2-create_spotify_script`
 
-3. Open The Pull Request
+### 3. Open The Pull Request
 
  Once you've finished writing the feature (and applicable unit tests) open a pull request on Github ([reference](https://help.github.com/articles/creating-a-pull-request/)). The base branch should be `master` for the pull request.
