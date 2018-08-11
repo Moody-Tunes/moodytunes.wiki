@@ -3,6 +3,7 @@ Note this guide follows the format of [#2](https://github.com/Moody-Tunes/moodyt
 Any ticket(s) that are blocked or blocking this ticket. Blocks goes first, followed by blocked by.
 
 > BLOCKS #ticket_number
+
 > BLOCKED BY #ticket_number
 
 Short description of what the ticket is meant to solve/accomplish. English preferred here, speak in high level
