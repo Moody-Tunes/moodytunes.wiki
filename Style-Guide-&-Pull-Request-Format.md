@@ -48,9 +48,10 @@ class MyOtherModule(objects):
 
 ### Imports    
 
-Imports should start with standard library imports, then Django imports, then third party imports, then our imports.
+Imports should start with standard library imports, then Django imports, then third party imports, then our imports. Each import section should be alphabetized with one newline between each section. When importing many features from one module, you can specify a tuple of objects to import with each object being on a separate line.
 
 ```python
+import csv
 import os
 
 from django.conf import settings
@@ -58,6 +59,12 @@ from django.conf import settings
 from requests import request
 
 from tunes.models import Emotion
+from base.module import (
+    my_module_one,
+    MyModuleClass,
+    MyModuleException,
+    helper_function
+)
 ```
 
 ### General Syntax ("The Pythonic Way")
