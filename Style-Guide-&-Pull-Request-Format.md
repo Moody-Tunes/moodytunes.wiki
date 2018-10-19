@@ -1,7 +1,7 @@
 This page contains information on code styling and proper way to open pull requests/issues to have code merged into MoodyTunes.
 
 
-## Style Standards
+# Style Standards
 When in doubt, use PEP8. It's the standard style guide for Python, incorporated in some fashion by many organizations who use the language. You can read the whole [document on PEP8](https://www.python.org/dev/peps/pep-0008/), but by and large follow these rules and you'll be okay:
 
 ### Variable Naming
@@ -76,7 +76,7 @@ Errors should never pass silently. Unless explicitly silenced.
 Simple is better than complex. Complex is better than complicated.
 
 
-## Opening Pull Requests and Issues
+# Opening Pull Requests and Issues
 We welcome all suggestions for improvements to this project, and simply ask that you follow a standard protocol for contributions:
 
 ### 1. Open An Issue
