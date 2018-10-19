@@ -2,7 +2,7 @@ This page contains information on code styling and proper way to open pull reque
 
 
 ## Style Standards
-When in doubt, use PEP8. It's the standard style guide for Python, incorporated in some fashion by many organizations who use the language. You can read the whole [document on PEP8](https://www.python.org/dev/peps/pep-0008/), but by and large follow these four rules and you'll be okay:
+When in doubt, use PEP8. It's the standard style guide for Python, incorporated in some fashion by many organizations who use the language. You can read the whole [document on PEP8](https://www.python.org/dev/peps/pep-0008/), but by and large follow these rules and you'll be okay:
 
 ### Variable Naming
 
@@ -30,6 +30,23 @@ logger.info(
 ### Line Spacing
 
 Two line breaks between class definitions. One line between function declarations.
+
+```python
+class MyModule(object):
+    var = 'name'
+
+    def some_method(self):
+        print('Doing some work...')
+
+
+class MyOtherModule(objects):
+    var = 'other_name'
+
+    def some_other_method(self):
+        print('Doing some other work...')
+```
+
+### Imports    
 
 Imports should start with standard library imports, then Django imports, then third party imports, then our imports.
 
