@@ -9,7 +9,7 @@ BLOCKED BY #ticket_number
 ```
 
 ### 2. Description
-Short explanation of what the ticket is meant to solve/accomplish. English preferred here, speak in high level
+Short explanation of what the ticket is meant to solve/accomplish. Plain English preferred here, speak in high level
 concepts with focus on the desired outcome of this ticket.
 
 > Once the database is built, we can write a script that will pull songs from Spotify's API. This script will fetch a reasonable number of songs from Spotify, parse the response for the needed information, and create song records from the data. This should be written as a management command, to allow for access to Django's model library and settings configuration.
