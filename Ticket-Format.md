@@ -34,9 +34,7 @@ Include concrete product this story should produce
 
 
 > Deliverables
-
 > - Management command to create Song instances from Spotify API
-
 > - Proper unit test coverage
 
 
