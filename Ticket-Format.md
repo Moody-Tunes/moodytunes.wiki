@@ -35,9 +35,9 @@ Include concrete product this story should produce
 
 > Deliverables
 
-> Management command to create Song instances from Spotify API
+> - Management command to create Song instances from Spotify API
 
-> Proper unit test coverage
+> - Proper unit test coverage
 
 
 Additional information (documentation, testing notes, design decisions) should be included as a comment on the ticket with the proper header
