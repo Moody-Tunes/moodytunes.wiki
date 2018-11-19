@@ -1,5 +1,7 @@
 Welcome to the moodytunes wiki!
 
+[![Build Status](https://travis-ci.org/Moody-Tunes/moodytunes.svg?branch=master)](https://travis-ci.org/Moody-Tunes/moodytunes)
+
 ## Index
 ### 1. How To Guides
 [Ticket Format](https://github.com/Moody-Tunes/moodytunes/wiki/Ticket-Format)
