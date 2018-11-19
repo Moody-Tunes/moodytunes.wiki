@@ -6,13 +6,13 @@ When in doubt, use PEP8. It's the standard style guide for Python, incorporated 
 
 ### Variable Naming
 
-Variables should be named using `snake_case_syntax`
+Variables and functions should be named using `snake_case_syntax`
 
 Classes should be named using `CamelCaseSyntax`
 
-Modules should be named using `snake_case_syntax`
+Modules (.py files) should be named using `snake_case_syntax`
 
-Settings should be named using `UPPER_CASE_WITH_UNDERSCORES`
+Settings (in common.py, common_foo.py) should be named using `UPPER_CASE_WITH_UNDERSCORES`
 
 ### Multi-Line Formatting
 
