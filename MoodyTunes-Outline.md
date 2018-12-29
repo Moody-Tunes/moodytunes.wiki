@@ -1,5 +1,7 @@
 This page will document the flow of MoodyTunes and how the site is intended to be used. The outline will follow a typical user through usage of the site and explain the interaction between the user and application.
 
+TODO: Build mockup of what these pages should look like
+
 ## 1) Browsing Songs
 
 As a user, I want to browse songs and evaluate them on whether or not they make me feel a desired emotion to build a playlist of songs for a particular emotion and narrow my window 
