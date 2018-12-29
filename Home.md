@@ -10,4 +10,5 @@ Welcome to the moodytunes wiki!
 
 ## 2. Documentation
 [Signal Usage In MTDJ](https://github.com/Moody-Tunes/moodytunes/wiki/Signal-Usage-In-MTDJ)
+
 [Basic Site Interaction](https://github.com/Moody-Tunes/moodytunes/wiki/MoodyTunes-Outline)
