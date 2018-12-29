@@ -8,5 +8,5 @@ Welcome to the moodytunes wiki!
 
 [Style Guide & Pull Requests Format](https://github.com/Moody-Tunes/moodytunes/wiki/Style-Guide-&-Pull-Request-Format)
 
-### 2. Reference
+### 2. Documentation
 [Signal Usage In MTDJ](https://github.com/Moody-Tunes/moodytunes/wiki/Signal-Usage-In-MTDJ)
