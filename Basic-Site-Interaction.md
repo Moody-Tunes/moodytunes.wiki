@@ -4,7 +4,7 @@ TODO: Build mockup of what these pages should look like
 
 ## 1) Browsing Songs
 
-As a user, I want to browse songs and evaluate them on whether or not they make me feel a desired emotion to build a playlist of songs for a particular emotion and narrow my window 
+As a user, I want to browse songs and evaluate them on whether or not they make me feel a desired emotion to build a playlist of songs for a particular emotion
 
 When the user navigates to the browse page, they are prompted to select an emotion and optional genre to filter songs by. On submission, they are presented with a list of Spotify play buttons that have a valence and energy within the boundaries of the user's UserEmotion record for that emotion. They can click on the play button to listen to a preview of the track, and optionally authenticate with Spotify to hear the entire song.
 
