@@ -2,6 +2,11 @@
 
 ### Database Schema
 Models and relational mappings
+- MoodyUser
+- Emotion
+- UserEmotion
+- Song
+- UserSongVote
 
 How user playlists are generated
 
