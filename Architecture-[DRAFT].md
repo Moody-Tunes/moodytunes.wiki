@@ -8,8 +8,6 @@ Models and relational mappings
 - Song
 - UserSongVote
 
-How user playlists are generated
-
 
 ### Emotional Calculation
 How valence and energy are used
