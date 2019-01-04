@@ -10,7 +10,7 @@ When the user navigates to the browse page, they are prompted to select an emoti
 
 There will also be buttons visually marked as Yes/No next to each button for the user to click to register a vote for that song. If a user votes positively on the song, the user's boundaries for that emotion are recalculated to factor in the vote. The play button will then be removed from the list of Spotify play buttons.
 
-## 2) Browsing Playlists
+## 2) Exploring Playlists
 
 As a user, I want to view playlists of songs I've voted as making me feel a certain emotion so I can feel that emtoion
 
