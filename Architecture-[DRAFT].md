@@ -1,4 +1,4 @@
-# MoodyTunes Architecture
+# mtdj Architecture
 
 ### Database Schema
 Models and relational mappings
