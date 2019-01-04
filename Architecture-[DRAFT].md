@@ -1,24 +1,24 @@
 # MoodyTunes Architecture
 
-## Database Schema
+### Database Schema
 Models and relational mappings
 
 How user playlists are generated
 
 
-## Emotional Calculation
+### Emotional Calculation
 How valence and energy are used
 
 What the Spotify integration gives us
 
 
-## Application Logic
+### Application Logic
 How browse playlists are generated
 
 How UserEmotion boundaries are calculated
 
 
-## Server Logic
+### Server Logic
 What backend endpoints are exposed
 
 How to interact with them
