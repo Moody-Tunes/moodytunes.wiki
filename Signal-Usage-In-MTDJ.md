@@ -1,6 +1,6 @@
 Django offers a built in way to call functions at various points during the course of interacting with the site. These hooks are known as [signals](https://docs.djangoproject.com/en/2.1/topics/signals/) and you can use them to add customized logic when certain events happen in Django. Note that these functions are called SYNCHRONOUSLY; they are not added to a message queue or delayed (unless all your signals do is call async tasks. maybe someday..)
 
-While this API allow us to abstract some of the logic we use in our application, it also can be a snag since it hides. some of the logic we use in our application. This document is meant to capture what signals are currently in place around mtdj so we can have a sense for what functionality is already covered by a signal.
+While this API allow us to abstract some of the logic we use in our application, it also can be a snag since it hides some of the logic we use in our application. This document is meant to capture what signals are currently in place around mtdj so we can have a sense for what functionality is already covered by a signal.
 
 ### accounts/
 [create_user_emotion_records](https://github.com/Moody-Tunes/moodytunes/blob/master/apps/accounts/signals.py#L8)
