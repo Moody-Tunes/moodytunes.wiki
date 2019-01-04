@@ -12,7 +12,7 @@ There will also be buttons visually marked as Yes/No next to each button for the
 
 ## 2) Exploring Playlists
 
-As a user, I want to view playlists of songs I've voted as making me feel a certain emotion so I can feel that emtoion
+As a user, I want to view playlists of songs I've voted as making me feel a certain emotion so I can feel that emotion
 
 When the user navigates to the browse page, they are prompted to select an emotion and optional genre to filter songs by. On submission, they are presented with a list of Spotify play buttons that the user has previously voted as making them feel the desired emotion. The user is also presented a visual graphic of their boundaries for that emotion, what their energy/valence for that emotion is, and where the songs they are seeing lie on the graph. This page should explain how we track user votes across the system and calculate their emotion boundaries based on songs they have previously voted on.
 
