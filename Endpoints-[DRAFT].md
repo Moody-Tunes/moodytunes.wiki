@@ -1,6 +1,7 @@
 ## tunes
 
 /tunes/browse
+
 Allowed methods: GET
 
 ```
