@@ -1,6 +1,6 @@
-## tunes
+# tunes
 
-/tunes/browse
+## /tunes/browse
 
 Allowed methods: GET
 
