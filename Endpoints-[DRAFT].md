@@ -1,12 +1,13 @@
 ## tunes
 
 /tunes/browse
+Allowed methods: GET
+
 ```
 GET /tunes/browse?emotion=HPY
 GET /tunes/browse?emotion=HPY&genre=hiphop
 GET /tunes/browse?emotion=HPY&jitter=.75
 ```
-Allowed methods: GET
 
 Required params:
 - emotion (str) Primary key value for an emotion in our system
