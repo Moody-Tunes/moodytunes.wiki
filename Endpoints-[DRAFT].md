@@ -9,6 +9,7 @@ All endpoints that return data do so using JSON format. You can view each of the
 ## /accounts/analytics/
 
 Allowed methods: GET
+
 Serializer: AnalyticsSerializer
 
 ```
