@@ -18,7 +18,7 @@ GET /accounts/analytics/?emotion=HPY&genre=hiphop
 ```
 
 Required params:
-- emotion (str) Primary key value for an emotion in our system
+- emotion (str) Short name for an emotion in our system
 
 Optional params:
 - genre (str) Spotify category to filter songs by
