@@ -29,6 +29,7 @@ Optional params:
 ## /tunes/browse/
 
 Allowed methods: GET
+
 Serializer: SongSerializer
 
 ```
@@ -68,6 +69,7 @@ DELETE /tune/vote/
 ## /tunes/playlist/
 
 Allowed methods: GET
+
 Serializer: SongSerializer
 
 ```
