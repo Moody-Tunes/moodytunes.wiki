@@ -14,4 +14,5 @@ Welcome to the moodytunes wiki!
 ## 3. Reference
 
 [API Endpoints](https://github.com/Moody-Tunes/moodytunes/wiki/Endpoints)
+
 [Signal Usage In MTDJ](https://github.com/Moody-Tunes/moodytunes/wiki/Signal-Usage-In-MTDJ)
