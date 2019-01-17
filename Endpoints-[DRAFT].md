@@ -45,7 +45,7 @@ Optional params:
 - genre (str) Spotify category to filter songs by
 - jitter (float [0-1]) Amount of "randomness" in the playlist. A higher value will include songs that are beyond the users boundaries for that emotion
 
-## /tunes/vote
+## /tunes/vote/
 
 Allowed methods: POST, DELETE
 
