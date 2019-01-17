@@ -1,14 +1,33 @@
+# accounts
+
+## /accounts/analytics/
+
+Allowed methods: GET
+Serializer: AnalyticsSerializer
+
+```
+GET /accounts/analytics/?emotion=HPY
+GET /accounts/analytics/?emotion=HPY&genre=hiphop
+```
+
+Required params:
+- emotion (str) Primary key value for an emotion in our system
+
+Optional params:
+- genre (str) Spotify category to filter requests by
+
+
 # tunes
 
-## /tunes/browse
+## /tunes/browse/
 
 Allowed methods: GET
 Serializer: SongSerializer
 
 ```
-GET /tunes/browse?emotion=HPY
-GET /tunes/browse?emotion=HPY&genre=hiphop
-GET /tunes/browse?emotion=HPY&jitter=.75
+GET /tunes/browse/?emotion=HPY
+GET /tunes/browse/?emotion=HPY&genre=hiphop
+GET /tunes/browse/?emotion=HPY&jitter=.75
 ```
 
 Required params:
@@ -23,10 +42,10 @@ Optional params:
 Allowed methods: POST, DELETE
 
 ```
-POST /tunes/vote
+POST /tunes/vote/
 {"emotion": "HPY", "song_code": "spotify:song:code", "vote": true}
 
-DELETE /tune/vote
+DELETE /tune/vote/
 {"emotion": "HPY", "song_code": "spotify:song:code"}
 ```
 
@@ -39,7 +58,7 @@ DELETE /tune/vote
 - emotion (str) Primary key value for an emotion in our system
 - song_code (str) Spotify song code for a record in our system
 
-## /tunes/playlist
+## /tunes/playlist/
 
 Allowed methods: GET
 Serializer: SongSerializer
