@@ -20,7 +20,7 @@ Required params:
 - emotion (str) Primary key value for an emotion in our system
 
 Optional params:
-- genre (str) Spotify category to filter requests by
+- genre (str) Spotify category to filter songs by
 
 
 # tunes
@@ -40,8 +40,8 @@ Required params:
 - emotion (str) Primary key value for an emotion in our system
 
 Optional params:
-- genre (str) Spotify category to filter requests by
-- jitter (float [0-1]) Amount of outliers in playlist
+- genre (str) Spotify category to filter songs by
+- jitter (float [0-1]) Amount of "randomness" in the playlist. A higher value will include songs that are beyond the users boundaries for that emotion
 
 ## /tunes/vote
 
@@ -78,4 +78,4 @@ Required params:
 - emotion (str) Primary key value for an emotion in our system
 
 Optional params:
-- genre (str) Spotify category to filter requests by
+- genre (str) Spotify category to filter songs by
