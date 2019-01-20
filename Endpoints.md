@@ -84,3 +84,13 @@ Required params:
 
 Optional params:
 - genre (str) Spotify category to filter songs by
+
+## /tunes/options
+
+Allowed methods: GET
+
+Serializer: OptionSerializer
+
+```
+GET /tunes/options/
+```
