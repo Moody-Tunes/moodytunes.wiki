@@ -65,6 +65,7 @@ from base.module import (
     MyModuleException,
     helper_function
 )
+from libs.utils import helper_function  # libs/ imports should always come last
 ```
 
 ### General Syntax ("The Pythonic Way")
