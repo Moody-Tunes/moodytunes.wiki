@@ -143,7 +143,8 @@ Example Response:
             "context": "",
             "description": ""
         }
-]
+    ]
+}
 ```
 
 ## /tunes/options
