@@ -27,7 +27,7 @@ Optional params:
 
 Example Response:
 
-``json
+```json
 {
     "emotion": "HPY",
     "emotion_name": "Happy",
@@ -37,7 +37,6 @@ Example Response:
     "total_songs": 1
 }
 ```
-
 
 # tunes
 
