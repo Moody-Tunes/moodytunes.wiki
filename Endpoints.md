@@ -59,6 +59,25 @@ Optional params:
 - genre (str) Spotify category to filter songs by
 - jitter (float [0-1]) Amount of "randomness" in the playlist. A higher value will include songs that are beyond the users boundaries for that emotion
 
+Example Response:
+
+```json
+[
+    {
+        "artist": "Mr President",
+        "name": "Night Time",
+        "genre": "funk",
+        "code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0"
+    },
+    {
+        "artist": "Blackalicious",
+        "name": "Make You Feel That Way",
+        "genre": "hiphop",
+        "code": "spotify:track:4TlYG3mKosVWfGbb9VfDh3"
+    }
+]
+```
+
 ## /tunes/vote/
 
 Allowed methods: POST, DELETE
