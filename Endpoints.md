@@ -99,6 +99,10 @@ DELETE /tune/vote/
 - emotion (str) Short name for an emotion in our system
 - song_code (str) Spotify song code for a record in our system
 
+Example Response:
+
+Both methods return empty bodies. A POST request returns a 201 on success, DELETE request returns 200 on success
+
 ## /tunes/playlist/
 
 Allowed methods: GET
@@ -116,6 +120,32 @@ Required params:
 Optional params:
 - genre (str) Spotify category to filter songs by
 
+Example Response:
+- We use paging for results that include more than 10 songs. The `next` value will contain the URL of the next batch of records, and `previous` will contain the URL of the previous batch.
+
+```json
+{
+    "count": 19,
+    "next": "https://moodytunes.vm/tunes/playlist/?emotion=HPY&page=2",
+    "previous": null,
+    "results": [
+        {
+            "emotion": {
+                "name": "HPY",
+                "full_name": "Happy"
+            },
+            "song": {
+                "artist": "Intocable",
+                "name": "Me Dueles",
+                "genre": "latin",
+                "code": "spotify:track:1A8HpG31aSITYc0XAjDSUi"
+            },
+            "context": "",
+            "description": ""
+        }
+]
+```
+
 ## /tunes/options
 
 Allowed methods: GET
@@ -124,4 +154,67 @@ Serializer: OptionSerializer
 
 ```
 GET /tunes/options/
+```
+
+Required Params:
+- None
+
+Optional Params:
+-None
+
+Example Response:
+
+```json
+{
+    "emotions": [
+        {
+            "name": "Melancholy",
+            "code": "MEL"
+        },
+        {
+            "name": "Calm",
+            "code": "CLM"
+        },
+        {
+            "name": "Happy",
+            "code": "HPY"
+        },
+        {
+            "name": "Excited",
+            "code": "EXC"
+        }
+    ],
+    "genres": [
+        "latin",
+        "punk",
+        "classical",
+        "hiphop",
+        "funk",
+        "party",
+        "chill",
+        "rock"
+    ],
+    "contexts": [
+        {
+            "name": "-----------",
+            "code": ""
+        },
+        {
+            "name": "Listening to music at a party",
+            "code": "PARTY"
+        },
+        {
+            "name": "Listening to music to relax",
+            "code": "RELAX"
+        },
+        {
+            "name": "Listening to music while working on a task",
+            "code": "WORK"
+        },
+        {
+            "name": "Doing something else",
+            "code": "OTHER"
+        }
+    ]
+}
 ```
