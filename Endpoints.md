@@ -25,6 +25,19 @@ Required params:
 Optional params:
 - genre (str) Spotify category to filter songs by
 
+Example Response:
+
+``json
+{
+    "emotion": "HPY",
+    "emotion_name": "Happy",
+    "genre": "hiphop",
+    "energy": 0.57,
+    "valence": 0.61,
+    "total_songs": 1
+}
+```
+
 
 # tunes
 
