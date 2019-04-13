@@ -1,9 +1,23 @@
-# mtdj Architecture
+# MoodyTunes Architecture
 
+This page will document the architecture of the mtdj project, namely the database schema and application design. This will assist in understanding the organization of the codebase and explain the way MoodyTunes is designed.
+ 
 ### Database Schema
-Models and relational mappings
+- [PosgreSQL](https://www.postgresql.org/)
+
+MoodyTunes uses a number of database tables to track the state of users in the site. The schema generally is meant to map votes on songs for an emotion to a user of the site.
+
+**Emotion**
+
+The fundamental table in the site is the `Emotion` table. This table stores the various emotions we have supported for our site. The schema is as follows:
+
+```
+STRING name
+FLOAT energy
+FLOAT valence
+```
+
 - MoodyUser
-- Emotion
 - UserEmotion
 - Song
 - UserSongVote
