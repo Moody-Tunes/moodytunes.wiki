@@ -2,6 +2,8 @@ This page outlines the REST endpoints exposed by the mtdj application. These vie
 
 All endpoints are protected by the `rest_framework.permissions.IsAuthenticated` permission class. Every request to this endpoint should have a valid sessionid passed in the request cookies. This prevents anonymous requests to the various endpoints, mostly for two reasons. One is that we don't want random people banging on our API, the other is that most endpoints are working in the context of a particular user and this type of permission class works well for that use case.
 
+All endpoints have a 5 requests/second throttle for all users. This is implemented to prevent a (D)DOS attack by a malicious user sending a large number of requests, overwhelming the server and preventing proper site traffic.
+
 All endpoints that accept data do so using JSON format. You must specify `application/json` as the request content type.
 
 All endpoints that return data do so using JSON format. You can view each of the specified serializer classes to see what the format of the data would be along with the type for each object in the response.
