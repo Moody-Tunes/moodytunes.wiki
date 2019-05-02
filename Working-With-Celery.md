@@ -6,9 +6,9 @@ To see the tasks currently in the queue, you can run the following set of comman
 
 ```python
 
-from celery.task.control import inspect
-inspector = inspect()
-inspector.scheduled()
+>>> from celery.task.control import inspect
+>>> inspector = inspect()
+>>> inspector.scheduled()
 ```
 
 This will return a dictionary of queues with lists of dictionaries of tasks currently queued for the worker.
@@ -17,6 +17,6 @@ This will return a dictionary of queues with lists of dictionaries of tasks curr
 
 To clear all tasks currently in the queue, you can run the following command from the command line
 
-`celery -A mtdj purge`
+`$ celery -A mtdj purge`
 
 This will purge all currently queued tasks from the worker for the project.
