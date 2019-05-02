@@ -17,6 +17,6 @@ This will return a dictionary of queues with lists of dictionaries of tasks curr
 
 To clear all tasks currently in the queue, you can run the following command from the command line
 
-`$ celery -A mtdj purge`
+`> celery -A mtdj purge`
 
 This will purge all currently queued tasks from the worker for the project.
