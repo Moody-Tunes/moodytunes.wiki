@@ -1,6 +1,6 @@
 This page outlines the REST endpoints exposed by the mtdj application. These views are meant to be consumed by whatever framework we decide to use for the front end and return data necessary for site operation.
 
-All endpoints are protected by the `rest_framework.permissions.IsAuthenticated` permission class. Every request to this endpoint should have a valid session passed in the request. This prevents anonymous requests to the various endpoints, mostly for two reasons. One is that we don't want random people banging on our API, the other is that most endpoints are working in the context of a particular user and this type of permission class works well for that use case.
+All endpoints are protected by the `rest_framework.permissions.IsAuthenticated` permission class. Every request to this endpoint should have a valid sessionid passed in the request cookies. This prevents anonymous requests to the various endpoints, mostly for two reasons. One is that we don't want random people banging on our API, the other is that most endpoints are working in the context of a particular user and this type of permission class works well for that use case.
 
 All endpoints that accept data do so using JSON format. You must specify `application/json` as the request content type.
 
