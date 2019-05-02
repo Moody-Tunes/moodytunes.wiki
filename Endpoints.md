@@ -114,6 +114,7 @@ Serializer: SongSerializer
 ```
 GET /tunes/playlist/?emotion=HPY
 GET /tunes/playlist/?emotion=HPY&genre=hiphop
+GET /tunes/playlist/?emotion=HPY&context=WORK
 ```
 
 Required params:
@@ -121,6 +122,7 @@ Required params:
 
 Optional params:
 - genre (str) Spotify category to filter songs by
+- context (str) Context of votes to filter by 
 
 Example Response:
 - We use paging for results that include more than 10 songs. The `next` value will contain the URL of the next batch of records, and `previous` will contain the URL of the previous batch.
