@@ -8,8 +8,8 @@ While this API allow us to abstract some of the logic we use in our application,
 - Called when a `MoodyUser` record is created
 - Creates a `UserEmotion` record for each `Emotion` we have in our database for the new user
 
-[update_user_boundaries](https://github.com/Moody-Tunes/moodytunes/blob/master/apps/accounts/signals.py#L25)
+[update_user_attributes](https://github.com/Moody-Tunes/moodytunes/blob/master/apps/accounts/signals.py#L25)
 
 - Called when a `UserSongVote` record is created
 - Will create a `UserEmotion` record if one does not exist for the user. This is useful if we add new emotions because we won't need to backfill the table for each user with the new emotion, they'll simply get created on the fly.
-- Updates the `UserEmotion` record `upper_bound` and `lower_bound` for the vote emotion if the song made the user feel the desired emotion
+- Updates the `UserEmotion` record attributes for the emotion if the song made the user feel the desired emotion (user upvoted the song)
