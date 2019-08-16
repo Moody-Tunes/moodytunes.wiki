@@ -100,7 +100,7 @@ Required Params:
 - None
 
 Optional Params:
--None
+- None
 
 Returns 400 if no cached playlist is found for the user
 
@@ -213,7 +213,7 @@ Required Params:
 - None
 
 Optional Params:
--None
+- None
 
 Example Response:
 
