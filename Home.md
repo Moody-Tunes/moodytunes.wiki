@@ -9,6 +9,8 @@ Welcome to the moodytunes wiki!
 
 [Ticket Format](https://github.com/Moody-Tunes/moodytunes/wiki/Ticket-Format)
 
+[Useful Filters](https://github.com/Moody-Tunes/moodytunes/wiki/Useful-Filters)
+
 ## 2. Overview
 [User Experience](https://github.com/Moody-Tunes/moodytunes/wiki/User-Experience)
 
