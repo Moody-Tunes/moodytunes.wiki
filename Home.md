@@ -21,3 +21,5 @@ Welcome to the moodytunes wiki!
 [Signal Usage In MTDJ](https://github.com/Moody-Tunes/moodytunes/wiki/Signal-Usage-In-MTDJ)
 
 [Working With Celery](https://github.com/Moody-Tunes/moodytunes/wiki/Working-With-Celery)
+
+[Regression Testing](https://github.com/Moody-Tunes/moodytunes/wiki/Regression-Testing)
