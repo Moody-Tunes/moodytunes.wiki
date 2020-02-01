@@ -3,7 +3,10 @@ Welcome to the moodytunes wiki!
 [![Build Status](https://travis-ci.org/Moody-Tunes/moodytunes.svg?branch=master)](https://travis-ci.org/Moody-Tunes/moodytunes)
 
 # Index
-## 1. How To Guides
+## 1. Overview
+[User Experience](https://github.com/Moody-Tunes/moodytunes/wiki/User-Experience)
+
+## 2. How To Guides
 
 [Style Guide & Pull Requests Format](https://github.com/Moody-Tunes/moodytunes/wiki/Style-Guide-&-Pull-Request-Format)
 
@@ -11,8 +14,6 @@ Welcome to the moodytunes wiki!
 
 [Useful Filters](https://github.com/Moody-Tunes/moodytunes/wiki/Useful-Filters)
 
-## 2. Overview
-[User Experience](https://github.com/Moody-Tunes/moodytunes/wiki/User-Experience)
 
 ## 3. Reference
 
