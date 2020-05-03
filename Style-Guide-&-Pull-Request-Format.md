@@ -58,15 +58,17 @@ from django.conf import settings
 
 from requests import request
 
-from tunes.models import Emotion
 from base.module import (
     my_module_one,
     MyModuleClass,
     MyModuleException,
     helper_function
 )
-from libs.utils import helper_function  # libs/ imports should always come last
+from libs.utils import helper_function
+from tunes.models import Emotion
 ```
+
+If you're using the pre-commit hooks, we use [importanize](https://pypi.org/project/importanize/) to automatically format imports, so you shouldn't have to worry about doing this manually.
 
 ### General Syntax ("The Pythonic Way")
 
