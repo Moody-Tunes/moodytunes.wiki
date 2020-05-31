@@ -43,7 +43,7 @@ Example Response:
     "emotion_name": "Happy",
     "energy": 0.57,
     "valence": 0.61,
-    "danceability": .57,
+    "danceability": 0.57,
     "total_songs": 1
 }
 ```
