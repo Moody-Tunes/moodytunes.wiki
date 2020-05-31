@@ -177,16 +177,16 @@ Example Response:
 
 ```json
 {
-    "count": 19,
-    "next": "https://moodytunes.vm/tunes/playlist/?emotion=HPY&page=2",
-    "previous": null,
-    "results": [
-        {
-             "song": {"code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0"},
-             "context": "",
-             "description": ""
-        }
-    ]
+  "count": 16,
+  "next": "https://moodytunes.us/tunes/playlist/?context=RELAX&emotion=MEL&page=2",
+  "previous": null,
+  "results": [
+    {
+      "song": {"code": "spotify:track:3TB1vpDEG4Z8cYgLwrgEYL"},
+      "context": "RELAX",
+      "description": "Chillin"
+    }
+  ]
 }
 ```
 
