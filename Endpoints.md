@@ -157,7 +157,7 @@ Both methods return empty bodies. A POST request returns a 201 on success, DELET
 
 Allowed methods: GET
 
-Serializer: SongSerializer
+Serializer: PlaylistSerializer
 
 ```
 GET /tunes/playlist/?emotion=HPY
