@@ -21,5 +21,5 @@ is:open is:issue label:Draft
 ### Find All Open Blocked Issues
 ```
 # From Issues
-is:open is:issue label:Draft
+is:open is:issue label:Blocked
 ```
