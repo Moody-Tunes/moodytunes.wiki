@@ -127,6 +127,9 @@ POST /tunes/vote/
 
 DELETE /tune/vote/
 {"emotion": "HPY", "song_code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0"}
+
+DELETE /tune/vote/
+{"emotion": "HPY", "song_code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0", "context": "WORK"}
 ```
 
 [POST] Required params:
@@ -141,6 +144,10 @@ DELETE /tune/vote/
 [DELETE] Required params:
 - emotion (str) Short name for an emotion in our system
 - song_code (str) Spotify song code for a record in our system
+
+[DELETE] Optional params:
+- context (str) Context value for votes on song to delete. Must be one of `UserSongVote.CONTEXT_CHOICES` constants
+
 
 Example Response:
 
