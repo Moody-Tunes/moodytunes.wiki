@@ -25,23 +25,25 @@ Serializer: AnalyticsSerializer
 ```
 GET /accounts/analytics/?emotion=HPY
 GET /accounts/analytics/?emotion=HPY&genre=hiphop
+GET /accounts/analytics/?emotion=HPY&context=WORK
+GET /accounts/analytics/?emotion=HPY&genre=hiphop&context=WORK
 ```
 
 Required params:
-- emotion (str) Short name for an emotion in our system
+- emotion (str) Code name for an emotion in our system
 
 Optional params:
-- genre (str) Spotify category to filter songs by
+- genre (str) Spotify category to filter voted songs
+- context (str) Vote context to filter by
 
 Example Response:
 
 ```json
 {
-    "emotion": "HPY",
     "emotion_name": "Happy",
-    "genre": "hiphop",
     "energy": 0.57,
     "valence": 0.61,
+    "danceability": .57,
     "total_songs": 1
 }
 ```
@@ -58,6 +60,8 @@ Serializer: SongSerializer
 GET /tunes/browse/?emotion=HPY
 GET /tunes/browse/?emotion=HPY&genre=hiphop
 GET /tunes/browse/?emotion=HPY&jitter=.75
+GET /tunes/browse/?emotion=HPY&limit=20
+GET /tunes/browse/?emotion=HPY&context=WORK
 ```
 
 Required params:
@@ -65,24 +69,16 @@ Required params:
 
 Optional params:
 - genre (str) Spotify category to filter songs by
-- jitter (float [0-1]) Amount of "randomness" in the playlist. A higher value will include songs that are beyond the users boundaries for that emotion
+- jitter (float [0-1]) Amount of "randomness" in the playlist. A higher value introduces greater variety of song attributes returned
+- limit (int) Number of songs to return in playlist. Note that the endpoint may return fewer tracks if there were fewer tracks return from query for songs
+- context (str) Context for votes to use in generating browse playlist for emotion and context for user
 
 Example Response:
 
 ```json
 [
-    {
-        "artist": "Mr President",
-        "name": "Night Time",
-        "genre": "funk",
-        "code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0"
-    },
-    {
-        "artist": "Blackalicious",
-        "name": "Make You Feel That Way",
-        "genre": "hiphop",
-        "code": "spotify:track:4TlYG3mKosVWfGbb9VfDh3"
-    }
+    {"code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0"},
+    {"code": "spotify:track:4TlYG3mKosVWfGbb9VfDh3"}
 ]
 ```
 
@@ -112,18 +108,8 @@ Example response:
   "context": "WORK",
   "description": "Working on codes",
   "playlist": [
-    {
-      "artist": "Mr President",
-      "name": "Night Time",
-      "genre": "funk",
-      "code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0"
-    },
-    {
-      "artist": "Blackalicious",
-      "name": "Make You Feel That Way",
-      "genre": "hiphop",
-      "code": "spotify:track:4TlYG3mKosVWfGbb9VfDh3"
-    }
+    {"code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0"},
+    {"code": "spotify:track:4TlYG3mKosVWfGbb9VfDh3"}
   ]
 }
 ```
@@ -134,16 +120,23 @@ Allowed methods: POST, DELETE
 
 ```
 POST /tunes/vote/
-{"emotion": "HPY", "song_code": "spotify:song:code", "vote": true}
+{"emotion": "HPY", "song_code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0", "vote": true}
+
+POST /tunes/vote/
+{"emotion": "HPY", "song_code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0", "vote": true, "context": "WORK", "description": "Working on codes"}
 
 DELETE /tune/vote/
-{"emotion": "HPY", "song_code": "spotify:song:code"}
+{"emotion": "HPY", "song_code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0"}
 ```
 
 [POST] Required params:
 - emotion (str) Short name for an emotion in our system
 - song_code (str) Spotify song code for a record in our system
 - vote (bool) Denotes whether or not user upvoted the song as making them feel the desired emotion
+
+[POST] Optional params:
+- context (str) Context value for vote. Must be one of `UserSongVote.CONTEXT_CHOICES` constants
+- description (str) Description of context for vote
 
 [DELETE] Required params:
 - emotion (str) Short name for an emotion in our system
@@ -182,18 +175,9 @@ Example Response:
     "previous": null,
     "results": [
         {
-            "emotion": {
-                "name": "HPY",
-                "full_name": "Happy"
-            },
-            "song": {
-                "artist": "Intocable",
-                "name": "Me Dueles",
-                "genre": "latin",
-                "code": "spotify:track:1A8HpG31aSITYc0XAjDSUi"
-            },
-            "context": "",
-            "description": ""
+             "song": {"code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0"},
+             "context": "",
+             "description": ""
         }
     ]
 }
