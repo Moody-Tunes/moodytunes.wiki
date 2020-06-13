@@ -1,6 +1,8 @@
 Welcome to the moodytunes wiki!
 
-[![Build Status](https://travis-ci.org/Moody-Tunes/moodytunes.svg?branch=master)](https://travis-ci.org/Moody-Tunes/moodytunes)
+![Test](https://github.com/Moody-Tunes/moodytunes/workflows/Test/badge.svg)
+
+![Lint](https://github.com/Moody-Tunes/moodytunes/workflows/Lint/badge.svg)
 
 # Index
 ## 1. Overview
