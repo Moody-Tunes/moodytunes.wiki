@@ -27,6 +27,7 @@ GET /accounts/analytics/?emotion=HPY
 GET /accounts/analytics/?emotion=HPY&genre=hiphop
 GET /accounts/analytics/?emotion=HPY&context=WORK
 GET /accounts/analytics/?emotion=HPY&genre=hiphop&context=WORK
+GET /accounts/analytics/?emotion=HPY&artist=Madlib
 ```
 
 Required params:
@@ -34,7 +35,8 @@ Required params:
 
 Optional params:
 - genre (str) Spotify category to filter voted songs
-- context (str) Vote context to filter by
+- context (str) Vote context codeword to filter voted songs
+- artist (str) Artist of songs to filter voted songs
 
 Example Response:
 
@@ -62,6 +64,7 @@ GET /tunes/browse/?emotion=HPY&genre=hiphop
 GET /tunes/browse/?emotion=HPY&jitter=.75
 GET /tunes/browse/?emotion=HPY&limit=20
 GET /tunes/browse/?emotion=HPY&context=WORK
+GET /tunes/browse/?emotion=HPY&artist=Madlib
 ```
 
 Required params:
@@ -71,7 +74,8 @@ Optional params:
 - genre (str) Spotify category to filter songs by
 - jitter (float [0-1]) Amount of "randomness" in the playlist. A higher value introduces greater variety of song attributes returned
 - limit (int) Number of songs to return in playlist. Note that the endpoint may return fewer tracks if there were fewer tracks return from query for songs
-- context (str) Context for votes to use in generating browse playlist for emotion and context for user
+- context (str) Vote context codeword to filter previously voted songs
+- artist (str) Artist of songs to filter voted songs
 
 Example Response:
 
@@ -183,6 +187,7 @@ Serializer: PlaylistSerializer
 GET /tunes/playlist/?emotion=HPY
 GET /tunes/playlist/?emotion=HPY&genre=hiphop
 GET /tunes/playlist/?emotion=HPY&context=WORK
+GET /tunes/playlist/?emotion=HPY&artist=Madlib
 ```
 
 Required params:
@@ -190,7 +195,8 @@ Required params:
 
 Optional params:
 - genre (str) Spotify category to filter songs by
-- context (str) Context of votes to filter by 
+- context (str) Vote context codeword to filter voted songs
+- artist (str) Artist of songs to filter voted songs
 
 Example Response:
 - We use paging for results that include more than 10 songs. The `next` value will contain the URL of the next batch of records, and `previous` will contain the URL of the previous batch.
