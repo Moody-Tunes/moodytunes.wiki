@@ -153,6 +153,26 @@ Example Response:
 
 Both methods return empty bodies. A POST request returns a 201 on success, DELETE request returns 200 on success
 
+## /tunes/vote/info/
+
+Allowed methods: GET
+
+Serializer: VoteInfoSerializer
+
+```
+GET /tunes/vote/info/?emotion=HPY&song_code=spotify:track:2zOdVxcYXq7i04m7gnrsr0
+```
+
+Required params:
+- emotion (str) Short name for an emotion in our system
+- song_code (str) Spotify song code for a record in our system
+
+Example Response:
+
+```json
+{"contexts": ["WORK", "PARTY"]}
+```
+
 ## /tunes/playlist/
 
 Allowed methods: GET
