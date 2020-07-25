@@ -98,7 +98,7 @@ Required Params:
 Optional Params:
 - None
 
-Returns 400 if no cached playlist is found for the user
+Returns 404 if no cached playlist is found for the user
 
 Example response:
 
