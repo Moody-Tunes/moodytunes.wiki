@@ -155,7 +155,11 @@ DELETE /tune/vote/
 
 Example Response:
 
-Both methods return empty bodies. A POST request returns a 201 on success, DELETE request returns 200 on success
+```json
+{"status": "OK"}
+```
+
+A POST request returns a 201 on success, DELETE request returns 200 on success
 
 ## /tunes/vote/info/
 
