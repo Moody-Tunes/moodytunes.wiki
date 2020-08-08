@@ -30,3 +30,12 @@ DEPLOYMENT NOTES
 - Should contain the exact scripts/commands/actions to take along with the deploy
 ```
 
+Verify that all the checks have passed before merging the PR into the production branch.
+
+## 2) Tag cradle master branch with release tag
+
+Once the production branch has the code to be deployed, the next step is to create a tag for the master branch of cradle to represent the cradle code being used in the deploy. This can be used to track what configuration for provisioning was used for a deploy for posterity sake as well as for investigative purposes if problems were to be found. The tag name should be `RELEASE-yyyy-mm-dd` similar to that of the release PR title.
+
+## 3) Deploy the application to production
+
+After merging the release branch into production and tagging the cradle master branch, we can run ansible against our production server to do the deploy. Consult the cradle documentation for how to provision a production server: https://github.com/Moody-Tunes/cradle/wiki/Spinning-Up-Production-Servers#provisioning.
