@@ -34,7 +34,7 @@ Verify that all the checks have passed before merging the PR into the production
 
 ## 2) Tag cradle master branch with release tag
 
-Once the production branch has the code to be deployed, the next step is to create a tag for the master branch of cradle to represent the cradle code being used in the deploy. This can be used to track what configuration for provisioning was used for a deploy for posterity sake as well as for investigative purposes if problems were to be found. The tag name should be `RELEASE-yyyy-mm-dd` similar to that of the release PR title.
+Once the production branch has the code to be deployed, the next step is to create a tag for the master branch of cradle to represent the cradle code being used in the deploy. This can be used to track what configuration for provisioning was used for a deploy for posterity sake as well as for investigative purposes if problems were to be found. The tag name should be `release-yyyy-mm-dd` similar to that of the release PR title.
 
 ## 3) Deploy the application to production
 
