@@ -16,6 +16,40 @@ All endpoints that return data do so using JSON format. You can view each of the
 
 # accounts
 
+## /accounts/user_profile/
+
+Allowed methods: GET, PATCH
+
+Serializer: UserProfileSerializer
+
+```
+GET /accounts/user_profile/
+
+PATCH /accounts/user_profile/
+{"has_rejected_spotify_auth": true}
+```
+
+[PATCH] Optional params:
+- has_rejected_spotify_auth: (bool) Indication for user opt-out of Spotify authentication
+
+Example Responses:
+
+GET
+
+```json
+{
+  "user_id": 1,
+  "has_rejected_spotify_auth": true
+}
+```
+
+PATCH
+
+```json
+{"status": "OK"}
+```
+
+PATCH requests return 201 on successful update.
 
 # tunes
 
