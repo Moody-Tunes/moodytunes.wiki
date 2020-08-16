@@ -211,16 +211,16 @@ Example Response:
   "count": 16,
   "next": "https://moodytunes.us/tunes/playlist/?context=RELAX&emotion=MEL&page=2",
   "previous": null,
-  "valence": .75,
-  "energy" .65,
-  "danceability": .50
-  "results": [
-    {
-      "song": {"code": "spotify:track:3TB1vpDEG4Z8cYgLwrgEYL"},
-      "context": "RELAX",
-      "description": "Chillin"
-    }
-  ]
+  "valence": 0.75,
+  "energy": 0.65,
+  "danceability": 0.50,
+  "results": [{
+    "song": {
+      "code": "spotify:track:3TB1vpDEG4Z8cYgLwrgEYL"
+    },
+    "context": "RELAX",
+    "description": "Chillin"
+  }]
 }
 ```
 
