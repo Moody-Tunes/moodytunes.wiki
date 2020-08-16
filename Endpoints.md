@@ -16,39 +16,6 @@ All endpoints that return data do so using JSON format. You can view each of the
 
 # accounts
 
-## /accounts/analytics/
-
-Allowed methods: GET
-
-Serializer: AnalyticsSerializer
-
-```
-GET /accounts/analytics/?emotion=HPY
-GET /accounts/analytics/?emotion=HPY&genre=hiphop
-GET /accounts/analytics/?emotion=HPY&context=WORK
-GET /accounts/analytics/?emotion=HPY&genre=hiphop&context=WORK
-GET /accounts/analytics/?emotion=HPY&artist=Madlib
-```
-
-Required params:
-- emotion (str) Code name for an emotion in our system
-
-Optional params:
-- genre (str) Spotify category to filter voted songs
-- context (str) Vote context codeword to filter voted songs
-- artist (str) Artist of songs to filter voted songs
-
-Example Response:
-
-```json
-{
-    "emotion_name": "Happy",
-    "energy": 0.57,
-    "valence": 0.61,
-    "danceability": 0.57,
-    "total_songs": 1
-}
-```
 
 # tunes
 
@@ -210,6 +177,9 @@ Example Response:
   "count": 16,
   "next": "https://moodytunes.us/tunes/playlist/?context=RELAX&emotion=MEL&page=2",
   "previous": null,
+  "valence": .75,
+  "energy" .65,
+  "danceability": .50
   "results": [
     {
       "song": {"code": "spotify:track:3TB1vpDEG4Z8cYgLwrgEYL"},
