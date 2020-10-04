@@ -1,4 +1,4 @@
-This page documents the steps for deploying changes to the production MoodyTunes environment.
+This page documents the steps for creating a release to deploy changes to the production MoodyTunes environment.
 
 ## 1) Create pull request from master to production
 
