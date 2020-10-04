@@ -16,7 +16,7 @@ Welcome to the moodytunes wiki!
 
 [Useful Filters](https://github.com/Moody-Tunes/moodytunes/wiki/Useful-Filters)
 
-[Deploying MoodyTunes](https://github.com/Moody-Tunes/moodytunes/wiki/Deploying-MoodyTunes)
+[Creating A Release](https://github.com/Moody-Tunes/moodytunes/wiki/Creating-A-Release)
 
 
 ## 3. Reference
