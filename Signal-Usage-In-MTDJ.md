@@ -5,11 +5,17 @@ While this API allow us to abstract some of the logic we use in our application,
 ### accounts/
 [create_user_emotion_records](https://github.com/Moody-Tunes/moodytunes/blob/master/apps/accounts/signals.py#L12)
 
-- Called when a `MoodyUser` record is created
-- Creates a `UserEmotion` record for each `Emotion` we have in our database for the new user
+- Called when a `MoodyUser` record is saved
+- Creates a `UserEmotion` record for each `Emotion` we have in our database for the new user if the user is created
 
 [update_user_attributes](https://github.com/Moody-Tunes/moodytunes/blob/master/apps/accounts/signals.py#L25)
 
-- Called when a `UserSongVote` record is created
-- Will create a `UserEmotion` record if one does not exist for the user. This is useful if we add new emotions because we won't need to backfill the table for each user with the new emotion, they'll simply get created on the fly.
-- Updates the `UserEmotion` record attributes for the emotion if the song made the user feel the desired emotion (user upvoted the song)
+- Called when a `UserSongVote` record is saved
+- Updates the `UserEmotion` record attributes for the user for the emotion if the song made the user feel the desired emotion (user upvoted the song)
+- Updates the `UserEmotion` record attributes for the user for the emotion if the vote has been "deleted"
+
+[update_spotify_top_artists](https://github.com/Moody-Tunes/moodytunes/blob/master/apps/accounts/signals.py#L39)
+
+- Called when a `SpotifyUserAuth` record is created
+- Updates the `SpotifyUserData` top_artists with the user's top Spotify artists
+- IMPORTANT: Needs the 30 second countdown before calling task to ensure the `SpotifyUserAuth` record is created. Because the auth record is created in a transaction, we need to ensure the record is actually created before calling the task
