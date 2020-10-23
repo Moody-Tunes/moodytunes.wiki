@@ -3,7 +3,7 @@ Django offers a built in way to call functions at various points during the cour
 While this API allow us to abstract some of the logic we use in our application, it also can be a snag since it hides some of the logic we use in our application. This document is meant to capture what signals are currently in place around mtdj so we can have a sense for what functionality is already covered by a signal.
 
 ### accounts/
-[create_user_emotion_records](https://github.com/Moody-Tunes/moodytunes/blob/master/apps/accounts/signals.py#L8)
+[create_user_emotion_records](https://github.com/Moody-Tunes/moodytunes/blob/master/apps/accounts/signals.py#L12)
 
 - Called when a `MoodyUser` record is created
 - Creates a `UserEmotion` record for each `Emotion` we have in our database for the new user
