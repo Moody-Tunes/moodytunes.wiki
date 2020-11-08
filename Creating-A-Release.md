@@ -24,10 +24,15 @@ CRADLE
 - Bulleted list of cradle changes that would be applied with the deploy
 - Should be a brief description of the change and a link to the PR/Issue related to the change
 
+APPS TO DEPLOY
+
+- Bulleted list of applications that should be deployed with this release
+- `mtdj`, `elk`, and `db` are our applications for MoodyTunes
+
 DEPLOYMENT NOTES
 
 - Checklist of actions to take before, during, or after the deploy
-- Should contain the exact scripts/commands/actions to take along with the deploy
+- Should contain the exact scripts/commands/actions to execute along with the deploy
 ```
 
 Verify that all the checks have passed before merging the PR into the production branch.
