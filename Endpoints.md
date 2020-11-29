@@ -204,7 +204,7 @@ Optional params:
 - artist (str) Artist of songs to filter voted songs
 
 Example Response:
-- We use paging for results that include more than 10 songs. The `next` value will contain the URL of the next batch of records, and `previous` will contain the URL of the previous batch.
+- We use paging for results that include more than 9 songs. The `next` value will contain the URL of the next batch of records, and `previous` will contain the URL of the previous batch.
 
 ```json
 {
