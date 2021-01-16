@@ -119,111 +119,6 @@ Example response:
 }
 ```
 
-## /tunes/vote/
-
-Allowed methods: POST, DELETE
-
-```
-POST /tunes/vote/
-{"emotion": "HPY", "song_code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0", "vote": true}
-
-POST /tunes/vote/
-{"emotion": "HPY", "song_code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0", "vote": true, "context": "WORK", "description": "Working on codes"}
-
-DELETE /tune/vote/
-{"emotion": "HPY", "song_code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0"}
-
-DELETE /tune/vote/
-{"emotion": "HPY", "song_code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0", "context": "WORK"}
-```
-
-[POST] Required params:
-- emotion (str) Short name for an emotion in our system
-- song_code (str) Spotify song code for a record in our system
-- vote (bool) Denotes whether or not user upvoted the song as making them feel the desired emotion
-
-[POST] Optional params:
-- context (str) Context value for vote. Must be one of `UserSongVote.CONTEXT_CHOICES` constants
-- description (str) Description of context for vote
-
-[DELETE] Required params:
-- emotion (str) Short name for an emotion in our system
-- song_code (str) Spotify song code for a record in our system
-
-[DELETE] Optional params:
-- context (str) Context value for votes on song to delete. Must be one of `UserSongVote.CONTEXT_CHOICES` constants
-
-
-Example Response:
-
-```json
-{"status": "OK"}
-```
-
-A POST request returns a 201 on success, DELETE request returns 200 on success
-
-## /tunes/vote/info/
-
-Allowed methods: GET
-
-Serializer: VoteInfoSerializer
-
-```
-GET /tunes/vote/info/?emotion=HPY&song_code=spotify:track:2zOdVxcYXq7i04m7gnrsr0
-```
-
-Required params:
-- emotion (str) Short name for an emotion in our system
-- song_code (str) Spotify song code for a record in our system
-
-Example Response:
-
-```json
-{"contexts": ["WORK", "PARTY"]}
-```
-
-## /tunes/playlist/
-
-Allowed methods: GET
-
-Serializer: PlaylistSerializer
-
-```
-GET /tunes/playlist/?emotion=HPY
-GET /tunes/playlist/?emotion=HPY&genre=hiphop
-GET /tunes/playlist/?emotion=HPY&context=WORK
-GET /tunes/playlist/?emotion=HPY&artist=Madlib
-```
-
-Required params:
-- emotion (str) Short name for an emotion in our system
-
-Optional params:
-- genre (str) Spotify category to filter songs by
-- context (str) Vote context codeword to filter voted songs
-- artist (str) Artist of songs to filter voted songs
-
-Example Response:
-- We use paging for results that include more than 9 songs. The `next` value will contain the URL of the next batch of records, and `previous` will contain the URL of the previous batch.
-
-```json
-{
-  "count": 16,
-  "next": "https://moodytunes.us/tunes/playlist/?context=RELAX&emotion=MEL&page=2",
-  "previous": null,
-  "valence": 0.75,
-  "energy": 0.65,
-  "danceability": 0.50,
-  "results": [{
-    "song": {
-      "code": "spotify:track:3TB1vpDEG4Z8cYgLwrgEYL"
-    },
-    "context": "RELAX",
-    "description": "Chillin"
-  }]
-}
-```
-
 ## /tunes/options
 
 Allowed methods: GET
@@ -295,4 +190,109 @@ Example Response:
         }
     ]
 }
+```
+
+## /tunes/playlist/
+
+Allowed methods: GET
+
+Serializer: PlaylistSerializer
+
+```
+GET /tunes/playlist/?emotion=HPY
+GET /tunes/playlist/?emotion=HPY&genre=hiphop
+GET /tunes/playlist/?emotion=HPY&context=WORK
+GET /tunes/playlist/?emotion=HPY&artist=Madlib
+```
+
+Required params:
+- emotion (str) Short name for an emotion in our system
+
+Optional params:
+- genre (str) Spotify category to filter songs by
+- context (str) Vote context codeword to filter voted songs
+- artist (str) Artist of songs to filter voted songs
+
+Example Response:
+- We use paging for results that include more than 9 songs. The `next` value will contain the URL of the next batch of records, and `previous` will contain the URL of the previous batch.
+
+```json
+{
+  "count": 16,
+  "next": "https://moodytunes.us/tunes/playlist/?context=RELAX&emotion=MEL&page=2",
+  "previous": null,
+  "valence": 0.75,
+  "energy": 0.65,
+  "danceability": 0.50,
+  "results": [{
+    "song": {
+      "code": "spotify:track:3TB1vpDEG4Z8cYgLwrgEYL"
+    },
+    "context": "RELAX",
+    "description": "Chillin"
+  }]
+}
+```
+
+## /tunes/vote/
+
+Allowed methods: POST, DELETE
+
+```
+POST /tunes/vote/
+{"emotion": "HPY", "song_code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0", "vote": true}
+
+POST /tunes/vote/
+{"emotion": "HPY", "song_code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0", "vote": true, "context": "WORK", "description": "Working on codes"}
+
+DELETE /tune/vote/
+{"emotion": "HPY", "song_code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0"}
+
+DELETE /tune/vote/
+{"emotion": "HPY", "song_code": "spotify:track:2zOdVxcYXq7i04m7gnrsr0", "context": "WORK"}
+```
+
+[POST] Required params:
+- emotion (str) Short name for an emotion in our system
+- song_code (str) Spotify song code for a record in our system
+- vote (bool) Denotes whether or not user upvoted the song as making them feel the desired emotion
+
+[POST] Optional params:
+- context (str) Context value for vote. Must be one of `UserSongVote.CONTEXT_CHOICES` constants
+- description (str) Description of context for vote
+
+[DELETE] Required params:
+- emotion (str) Short name for an emotion in our system
+- song_code (str) Spotify song code for a record in our system
+
+[DELETE] Optional params:
+- context (str) Context value for votes on song to delete. Must be one of `UserSongVote.CONTEXT_CHOICES` constants
+
+
+Example Response:
+
+```json
+{"status": "OK"}
+```
+
+A POST request returns a 201 on success, DELETE request returns 200 on success
+
+## /tunes/vote/info/
+
+Allowed methods: GET
+
+Serializer: VoteInfoSerializer
+
+```
+GET /tunes/vote/info/?emotion=HPY&song_code=spotify:track:2zOdVxcYXq7i04m7gnrsr0
+```
+
+Required params:
+- emotion (str) Short name for an emotion in our system
+- song_code (str) Spotify song code for a record in our system
+
+Example Response:
+
+```json
+{"contexts": ["WORK", "PARTY"]}
 ```
