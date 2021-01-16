@@ -14,13 +14,14 @@ While this API allow us to abstract some of the logic we use in our application,
 - Updates the `UserEmotion` record attributes for the user for the emotion if the song made the user feel the desired emotion (user upvoted the song)
 - Updates the `UserEmotion` record attributes for the user for the emotion if the vote has been "deleted"
 
-[update_spotify_top_artists](https://github.com/Moody-Tunes/moodytunes/blob/master/apps/accounts/signals.py#L41)
-
-- Called when a `SpotifyUserAuth` record is created
-- Updates the `SpotifyUserData` top_artists with the user's top Spotify artists
-- IMPORTANT: Needs the 30 second countdown before calling task to ensure the `SpotifyUserAuth` record is created. Because the auth record is created in a transaction, we need to ensure the record is actually created before calling the task
-
 [log_failed_login_attempt](https://github.com/Moody-Tunes/moodytunes/blob/master/apps/accounts/utils.py#L7)
 
 - Called when a user login fails (incorrect username/password)
 - Hooks into the `user_login_failed` Django signal
+
+### spotify/
+
+[update_spotify_top_artists](https://github.com/Moody-Tunes/moodytunes/blob/master/apps/spotify/signals.py#L9)
+
+- Called when a `SpotifyAuth` record is created
+- Updates the `SpotifyUserData` top_artists with the user's top Spotify artists
