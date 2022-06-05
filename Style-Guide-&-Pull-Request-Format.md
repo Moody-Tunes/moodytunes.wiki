@@ -39,7 +39,7 @@ class MyModule(object):
         print('Doing some work...')
 
 
-class MyOtherModule(objects):
+class MyOtherModule(object):
     var = 'other_name'
 
     def some_other_method(self):
